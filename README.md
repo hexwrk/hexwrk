@@ -3,7 +3,7 @@
 <div align="center">
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=F85149&center=true&vCenter=true&width=680&lines=3rd-Year+BSc+IT+%7C+Cybersecurity+%26+Data+Analytics;Building+tools+that+make+systems+more+secure;OSCP-bound+%7C+HTB%3A+hexwrk+%7C+THM%3A+Furios;Learning+by+doing)](https://hexwrk.github.io/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=F85149&center=true&vCenter=true&width=680&lines=BSc+IT+Graduate+%7C+Cybersecurity+%26+Data+Analytics;Building+tools+that+make+systems+more+secure;OSCP-bound+%7C+HTB%3A+hexwrk+%7C+THM%3A+Furios;Learning+by+doing)](https://hexwrk.github.io/)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hexwrk.github.io-f85149?style=for-the-badge&logo=github&logoColor=white)](https://hexwrk.github.io/)
 ![profile views](https://komarev.com/ghpvc/?username=hexwrk&color=f85149&style=for-the-badge&label=recon+hits)
@@ -14,14 +14,14 @@
 
 ### `> whoami`
 
-3rd-year BSc IT student at **Richfield Graduate Institute of Technology**, specialising in **cybersecurity** and **data analytics**. I build tooling in isolated VM labs and on HTB/THM, then work out how a SOC would catch it. Red-team methodology, blue-team awareness.
+BSc IT graduate (Richfield, 2026) specialising in **cybersecurity** and **data analytics**, contracting on **Momentum Group's** technology security team. I build tooling in isolated VM labs and on HTB/THM, then work out how a SOC would catch it. Red-team methodology, blue-team awareness.
 
 ---
 
 ### `> current focus`
 
-- Security analysis tooling and threat detection systems
-- Data visualization dashboards for security operations
+- Security review and compliance testing for enterprise AI tools
+- LLM code review in CI/CD, with a human owning every merge
 - Machine learning applications in cybersecurity
 - Active on TryHackMe and Hack The Box (methodology over walkthroughs)
 
@@ -52,17 +52,45 @@
 
 ### `> featured operations`
 
+**Security and AI tooling**
+
+**[ai-review-platform](https://github.com/hexwrk/ai-review-platform)**
+Six-stage GitLab CI/CD pipeline that runs four LLM agents on merge requests: security review, fix, functionality test, final verification. Each agent has a narrow tool allow-list, none can merge or approve, and a human makes the final call.
+`JavaScript` · `GitLab CI` · `LLM agents`
+
 **[security-pre-commit-scanner](https://github.com/hexwrk/security-pre-commit-scanner)**
-Git pre-commit hook that blocks insecure code before it reaches history. **V2** pairs fast regex pre-filtering with a local **Ollama / qwen2.5-coder:14b** triage layer to cut false positives, so hardcoded secrets, SQL injection, unsafe command execution, and weak crypto get flagged without the noise. Multi-language `rules.yaml`, index-aware staged-file reads via `git show :<path>`, `SCANNER_AI_TRIAGE` env toggle.
-`Python` · `Ollama` · `Git hooks` · `YAML`
+Git pre-commit hook that blocks hardcoded secrets, SQL injection, unsafe command execution and weak crypto before they reach history. V2, with a local Ollama triage layer to cut false positives, is not published yet.
+`Python` · `Git hooks`
 
-**[Devlog](https://github.com/hexwrk/devlog)**
-DevLog is a local-first desktop task manager for IT, computer science, and cybersecurity students. It combines a fast task board with skill progression, completion streaks, and a small RPG-style XP system. Your tasks stay in a local JSON file; there is no account, server, or analytics service.
-`Python` 
+**[hextrap](https://github.com/hexwrk/hextrap)**
+Red-team lab toolkit. Chains recon, enumeration and vulnerability scanning at three intensity levels and writes a report. Needs scope confirmation, and stops before exploitation by design.
+`Bash` · `Nmap` · `ffuf`
 
-**[Guardian](https://github.com/hexwrk/ai-review-platform)**
-Central repository for GitLab Duo custom agents that perform automated, multi-stage code review on merge requests across the group. The platform runs four agents in sequence inside a GitLab CI pipeline: a security reviewer, a fix implementer, a functionality tester, and a final verifier. Every agent is constrained to a narrow, explicit tool allow-list and none of them can merge or approve their own work — a human always makes the final merge decision.
-`Javascript` 
+**[SecureFlow](https://github.com/hexwrk/log-analyzer)** (in development)
+Log anomaly detection: parses Apache, auth and syslog data, flags outliers with Isolation Forest, and serves alerts to a React dashboard.
+`Python` · `FastAPI` · `scikit-learn` · `React`
+
+**Software and robotics**
+
+**[SchediQ](https://github.com/hexwrk/SchediQ)**
+AI-assisted study scheduler. An LLM parses plain-English tasks, then a deterministic engine plans them. 116-test backend suite.
+`Next.js` · `Express` · `PostgreSQL` · `TypeScript`
+
+**[webots-hybrid-autonav](https://github.com/hexwrk/webots-hybrid-autonav)**
+Autonomous robot with LiDAR and camera fusion, A* and PID, plus a five-robot swarm that survives losing any one agent.
+`Python` · `Webots` · `scikit-learn`
+
+**[PIMS](https://github.com/hexwrk/PIMS)**
+Pharmacy inventory and point-of-sale desktop app with role-based access and atomic checkout.
+`Java` · `Swing` · `MySQL`
+
+**[SmartPantryManager](https://github.com/hexwrk/SmartPantryManager)**
+Android app that shows which recipes you can cook from what is in your pantry.
+`Java` · `Android` · `Room`
+
+**[DevLog](https://github.com/hexwrk/devlog)**
+Local-first desktop task manager for IT and security students, with XP and streaks. No account, no server.
+`Python`
 
 ---
 
@@ -87,8 +115,8 @@ Central repository for GitLab Duo custom agents that perform automated, multi-st
 
 ### `> training`
 
-- **TryHackMe** — Security Operations path (active)
-- **Hack The Box** — penetration testing, active machines
+- **TryHackMe**: Security Operations path (active)
+- **Hack The Box**: penetration testing, active machines
 - Self-directed threat intelligence and ML-for-security study, building toward **OSCP**
 
 ---
