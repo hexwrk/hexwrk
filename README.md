@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:f85149&height=200&section=header&text=hexwrk&fontColor=f85149&fontSize=72&fontAlignY=38&animation=fadeIn&desc=offensive%20tooling%20%2F%2F%20detection%20engineering%20%2F%2F%20data&descAlignY=58&descSize=16&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:f85149&height=200&section=header&text=hexwrk&fontColor=f85149&fontSize=72&fontAlignY=38&animation=fadeIn&desc=offensive%20tooling%20%2F%2F%20exploit%20dev%20%2F%2F%20ai&descAlignY=58&descSize=16&descAlign=50" width="100%"/>
 
 <div align="center">
 
@@ -14,7 +14,7 @@
 
 ### `> whoami`
 
-BSc IT graduate (Richfield, 2026) specialising in **cybersecurity** and **data analytics**, contracting at **Momentum Group** as an AI engineer and automation intern. I build tooling in isolated VM labs and on HTB/THM, then work out how a SOC would catch it. Red-team methodology, blue-team awareness.
+BSc IT graduate (Richfield, 2026) specialising in **cybersecurity** and **data analytics**, contracting at **Momentum Group** as an AI engineer and automation intern. I build offensive tooling in isolated VM labs and practise on HTB and THM. Red-team focus, building toward **OSCP**.
 
 ---
 
@@ -115,7 +115,7 @@ Local-first desktop task manager for IT and security students, with XP and strea
 
 ### `> training`
 
-- **TryHackMe**: Security Operations path (active)
+- **TryHackMe**: active, as Furios
 - **Hack The Box**: penetration testing, active machines
 - Self-directed threat intelligence and ML-for-security study, building toward **OSCP**
 
