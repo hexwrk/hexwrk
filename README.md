@@ -14,7 +14,7 @@
 
 ### `> whoami`
 
-BSc IT graduate (Richfield, 2026) specialising in **cybersecurity** and **data analytics**, contracting on **Momentum Group's** technology security team. I build tooling in isolated VM labs and on HTB/THM, then work out how a SOC would catch it. Red-team methodology, blue-team awareness.
+BSc IT graduate (Richfield, 2026) specialising in **cybersecurity** and **data analytics**, contracting at **Momentum Group** as an AI engineer and automation intern. I build tooling in isolated VM labs and on HTB/THM, then work out how a SOC would catch it. Red-team methodology, blue-team awareness.
 
 ---
 
